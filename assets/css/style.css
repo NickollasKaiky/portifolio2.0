@@ -20,6 +20,10 @@ h3 {
     font-style: normal;
 }
 
+.navbar{
+  background-color: #fff;
+}
+
 footer{
   background-color: #13191F;
 }
@@ -29,7 +33,6 @@ footer{
 }
 
 [data-bs-theme="dark"] .navbar,
-[data-bs-theme="dark"] footer,
 [data-bs-theme="dark"] .card {
   background-color: #13191F;
 }
