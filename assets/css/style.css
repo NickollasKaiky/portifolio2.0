@@ -1,5 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
 
+:root {
+  --cor-fundo-nav: #13191F;
+  --cor-secundaria: #6c757d;
+  --cor-destaque: #ffc107;
+  --cor-fundo-card: #f8f9fa;
+}
+
 .ajuste-scroll {
     scroll-margin-top: 80px;
 }
@@ -12,3 +19,20 @@ h3 {
     font-weight: 400;
     font-style: normal;
 }
+
+footer{
+  background-color: #13191F;
+}
+
+[data-bs-theme="light"] .navbar{
+  background-color: #fff;
+}
+
+[data-bs-theme="dark"] .navbar,
+[data-bs-theme="dark"] footer,
+[data-bs-theme="dark"] .card {
+  background-color: #13191F;
+}
+
+
+
