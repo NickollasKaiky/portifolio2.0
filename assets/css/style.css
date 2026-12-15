@@ -1,5 +1,34 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
 
+:root {
+  --asfalto-900: #0D1217;
+  --asfalto-800: #13191F;
+  --asfalto-700: #1B2229;
+  --cinza-aco: #5C6B7A;
+  --cinza-claro: #9AA7B4;
+  --areia: #F6F4EF;
+  --ambar: #F5B700;
+  --ambar-escuro: #A67200;
+  --turquesa: #168F85;
+  --turquesa-claro: #2EC4B6;
+}
+
+[data-bs-theme="light"] {
+  --bs-body-bg: var(--areia);
+  --bs-body-color: var(--asfalto-700);
+  --bs-secondary-color: var(--cinza-aco);
+  --bs-link-color: var(--ambar-escuro);
+  --bs-info: var(--turquesa);
+}
+
+[data-bs-theme="dark"] {
+  --bs-body-bg: var(--asfalto-900);
+  --bs-body-color: #E8ECEF;
+  --bs-secondary-color: var(--cinza-claro);
+  --bs-link-color: var(--ambar);
+  --bs-info: var(--turquesa-claro);
+}
+
 .ajuste-scroll {
     scroll-margin-top: 80px;
 }
